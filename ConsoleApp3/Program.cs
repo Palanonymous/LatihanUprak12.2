@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 
 
 namespace UPRAK12._2
@@ -9,7 +9,7 @@ namespace UPRAK12._2
         // Deklarasi array
         static string[] kantongKelereng = new string[0];
         static string[] jumlahKelerengMerah = new string[0];
-        static string[] JumlahKelerengBiru = new string[0];
+        static string[] jumlahKelerengBiru = new string[0];
 
         static void Main(string[] args)
         {
@@ -20,7 +20,7 @@ namespace UPRAK12._2
 
 
             float nKelerengMerah = Kombinasi(jumlahKelerengMerah.Length, 2);
-            float nKelerengBiru = Kombinasi(JumlahKelerengBiru.Length, 1);
+            float nKelerengBiru = Kombinasi(jumlahKelerengBiru.Length, 1);
             float nA = nKelerengBiru * nKelerengMerah;
 
 
@@ -34,7 +34,7 @@ namespace UPRAK12._2
 
 
             nKelerengMerah = Kombinasi(jumlahKelerengMerah.Length, 1);
-            nKelerengBiru = Kombinasi(JumlahKelerengBiru.Length, 2);
+            nKelerengBiru = Kombinasi(jumlahKelerengBiru.Length, 2);
             nA = nKelerengBiru * nKelerengMerah;
 
             peluang = (nA / nS) * 100;
@@ -49,7 +49,7 @@ namespace UPRAK12._2
 
 
             nKelerengMerah = Kombinasi(jumlahKelerengMerah.Length, 3);
-            nKelerengBiru = Kombinasi(JumlahKelerengBiru.Length, 5);
+            nKelerengBiru = Kombinasi(jumlahKelerengBiru.Length, 5);
             nA = nKelerengBiru * nKelerengMerah;
 
             peluang = (nA / nS) * 100;
@@ -59,9 +59,9 @@ namespace UPRAK12._2
         static void DeklarasikantongKelereng(int kelerengMerah, int kelerengBiru)
         {
             jumlahKelerengMerah = new string[kelerengMerah];
-            JumlahKelerengBiru = new string[kelerengBiru];
+            jumlahKelerengBiru = new string[kelerengBiru];
 
-            int totalElemenKelereng = JumlahKelerengBiru.Length + jumlahKelerengMerah.Length;
+            int totalElemenKelereng = jumlahKelerengBiru.Length + jumlahKelerengMerah.Length;
             kantongKelereng = new string[totalElemenKelereng];
 
             for (int i = 0; i < kelerengMerah; i++)
